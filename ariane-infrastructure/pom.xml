@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.ariane</groupId>
+    <artifactId>ariane-parent</artifactId>
+    <version>0.0.1-SNAPSHOT</version>
+  </parent>
+  <artifactId>ariane-infrastructure</artifactId>
+  <packaging>pom</packaging>
+  <name>ariane-infrastructure</name>
+  <modules>
+    <module>adapter-ai-langgraph4j</module>
+    <module>adapter-ontology-jena</module>
+    <module>adapter-blockchain-web3j</module>
+    <module>adapter-neo4j</module>
+    <module>adapter-monitoring</module>
+  </modules>
+</project>

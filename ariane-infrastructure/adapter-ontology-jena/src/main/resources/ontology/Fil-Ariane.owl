@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://com.ariane/ontology/fil-ariane#"
+     xml:base="http://com.ariane/ontology/fil-ariane"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+    <owl:Ontology rdf:about="http://com.ariane/ontology/fil-ariane"/>
+
+    <!-- Classes -->
+    <owl:Class rdf:about="http://com.ariane/ontology/fil-ariane#Entity"/>
+    <owl:Class rdf:about="http://com.ariane/ontology/fil-ariane#Person">
+        <rdfs:subClassOf rdf:resource="http://com.ariane/ontology/fil-ariane#Entity"/>
+        <owl:disjointWith rdf:resource="http://com.ariane/ontology/fil-ariane#Organization"/>
+    </owl:Class>
+    <owl:Class rdf:about="http://com.ariane/ontology/fil-ariane#Organization">
+        <rdfs:subClassOf rdf:resource="http://com.ariane/ontology/fil-ariane#Entity"/>
+    </owl:Class>
+
+    <!-- Project Specific Constraints -->
+    <owl:ObjectProperty rdf:about="http://com.ariane/ontology/fil-ariane#worksFor">
+        <rdfs:domain rdf:resource="http://com.ariane/ontology/fil-ariane#Person"/>
+        <rdfs:range rdf:resource="http://com.ariane/ontology/fil-ariane#Organization"/>
+    </owl:ObjectProperty>
+
+</rdf:RDF>
